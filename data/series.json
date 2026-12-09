@@ -871,7 +871,21 @@
       "id": "s4",
       "title": "Staffel 4",
       "tagline": "Älter werden. Vernünftig werden. Eins von beidem reicht.",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "s4f1",
+          "no": "1",
+          "title": "Morgenlatte",
+          "date": "2026-12-12",
+          "logline": "Die WG lebt jetzt gesünder. Aber nicht unbedingt gesitteter.",
+          "summary": "Ausgefeiert? Nach der ausschweifenden „Return of the Living Dead“-Gothic-Party hat die WG vorübergehend Zuwachs bekommen.  Doch nicht alle Bewohner profitieren gleichermaßen davon....",
+          "video": {
+            "id": "1253817229",
+            "h": "0293f23bf7"
+          },
+          "talk": null
+        }
+      ]
     }
   ],
   "tiers": [
