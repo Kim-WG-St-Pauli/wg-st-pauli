@@ -866,6 +866,12 @@
           "talk": null
         }
       ]
+    },
+    {
+      "id": "s4",
+      "title": "Staffel 4",
+      "tagline": "Älter werden. Vernünftig werden. Eins von beidem reicht.",
+      "episodes": []
     }
   ],
   "tiers": [
