@@ -873,6 +873,19 @@
       "tagline": "Älter werden. Vernünftig werden. Eins von beidem reicht.",
       "episodes": [
         {
+          "id": "s4f2",
+          "no": "2",
+          "title": "Nebenwirkungen",
+          "date": "2026-12-19",
+          "logline": "Sex, Drugs & Verdauungsprobleme",
+          "summary": "Sex im Alter? Läuft. Gesunde Ernährung? Läuft auch. Nur die Mitbewohner hätten sich das mit den Nebenwirkungen irgendwie anders vorgestellt.",
+          "video": {
+            "id": "1254730193",
+            "h": "2a3e4485c6"
+          },
+          "talk": null
+        },
+        {
           "id": "s4f1",
           "no": "1",
           "title": "Morgenlatte",
